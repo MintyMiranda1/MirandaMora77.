@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Game Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Game Hub</h1>
+    <p>Play browser games you own or have permission to publish.</p>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Games</h2>
+      <ul class="game-list" id="gameList">
+        <!-- dynamically populated from games/manifest.json -->
+      </ul>
+      <p class="note">Do not use this site to bypass network restrictions. Get permission from your network admin if required.</p>
+    </aside>
+
+    <section class="player">
+      <div class="player-header">
+        <div>
+          <h3 id="playerTitle">Select a game</h3>
+          <div id="playerAuthor" style="font-size:12px;color:var(--muted)"></div>
+        </div>
+        <div id="playerScore">Score: 0</div>
+      </div>
+      <iframe id="gameFrame" src="games/sample-game.html" frameborder="0" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Host games you have rights to. See README for deployment and licensing notes.</small>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

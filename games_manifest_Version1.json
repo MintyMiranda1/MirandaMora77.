@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Sample: Dodge Squares",
+    "src": "games/sample-game.html",
+    "author": "Local Example",
+    "license": "MIT",
+    "thumb": "games/thumbs/sample.png",
+    "source_url": ""
+  }
+
+  /* To add more games, add entries like:
+  ,
+  {
+    "title": "2048",
+    "src": "games/2048/index.html",
+    "author": "Gabriele Cirulli (or author)",
+    "license": "MIT",
+    "thumb": "games/thumbs/2048.png",
+    "source_url": "https://github.com/your/source-or-upstream"
+  }
+  */
+]
